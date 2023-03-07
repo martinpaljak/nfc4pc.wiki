@@ -3,7 +3,7 @@ Tested:
 - ACS ACR1252
 - Feitian R502
 
-# Usage
+## Usage
 Use Zulu JDK 17+ for Intel, also on Apple silicon.
 
     java -jar nfc4pc-230307.jar
@@ -29,5 +29,5 @@ All tags (with or without URL) open at a different URL. A tag with original URL 
 All tags will generate a type `application/x-www-form-urlencoded` POST request to `http://example.com/foobar` with values `uid` and `url` (optional)
 
 
-# Headless and UI-less operation
+## Headless and UI-less operation
 `--headless` will run in headless mode, meaning that only webhooks are supported. `--no-gui` will not show any UI (tray icon) but will still open the browser.
