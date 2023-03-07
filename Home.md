@@ -1,10 +1,10 @@
 ## Choose your reader
-Tested:
+Tested (Windows 10 x64, macOS 13.2 M1, Linux amd64):
 - ACS ACR1252
 - Feitian R502
 
 ## Usage
-Use Zulu JDK 17+ for Intel, also on Apple silicon.
+Use Zulu JDK 17+ (for Intel, also on Apple silicon, due to JavaFX OR use it headless)
 
     java -jar nfc4pc-230307.jar
 
