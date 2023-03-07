@@ -28,6 +28,7 @@ All tags (with or without URL) open at a different URL. A tag with original URL 
 
 All tags will generate a type `application/x-www-form-urlencoded` POST request to `http://example.com/foobar` with values `uid` and `url` (optional)
 
+Use `--authorization <header>` to add Authorization header to the webhook POST. Values like `Bearer XXXXXXXX` and `Basic ZGVtbzpwQDU1dzByZA==` work (full authorization header)
 
 ## Headless and UI-less operation
 `--headless` will run in headless mode, meaning that only webhooks are supported. `--no-gui` will not show any UI (tray icon) but will still open the browser.
