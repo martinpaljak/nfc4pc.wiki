@@ -14,8 +14,8 @@ Tested (Windows 10 x64, macOS 13.4 M1, Linux amd64 (Debian Bookworm)):
 - ACS ACR1252U [manufacturer](https://www.acs.com.hk/en/products/342/acr1252u-usb-nfc-reader-iii-nfc-forum-certified-reader/), [CCID](https://ccid.apdu.fr/ccid/shouldwork.html#0x072F0x223E)
 - ACS ACR1255U-J1 [manufacturer](https://www.acs.com.hk/en/products/403/acr1255u-j1-acs-secure-bluetooth®-nfc-reader/), [CCID](https://ccid.apdu.fr/ccid/shouldwork.html#0x072F0x223F)
 - Feitian R502-CL [manufacturer/shop](https://shop.ftsafe.us/products/r502), [CCID](https://ccid.apdu.fr/ccid/shouldwork.html#0x096E0x0608)
-- ACS ACR122U [CCID](https://ccid.apdu.fr/ccid/shouldwork.html#0x072F0x90CC) (not recommended, see also [this notice](https://www.acs.com.hk/en/press-release/2266/advanced-card-systems-ltd.-declaration-against-counterfeit-acr122u-nfc-readers/))
-- Probably other ACS readers as well.
+- ~~ACS ACR122U [CCID](https://ccid.apdu.fr/ccid/shouldwork.html#0x072F0x90CC)~~ (not recommended, see also [this notice](https://www.acs.com.hk/en/press-release/2266/advanced-card-systems-ltd.-declaration-against-counterfeit-acr122u-nfc-readers/))
+- Probably other readers, from ACS and others. 
 
 ## Running nfc4pc
 Use Zulu JDK 17+ (for Intel, also on Apple silicon, due to JavaFX) OR use it headless
@@ -46,20 +46,20 @@ Normally, the URL that is read from the tag is the URL that is used (opened in b
 
 ## UID-s
 
-    java -jar nfc4pc-230307.jar -uid-url http://example.com/foobar
+    nfc -uid-url http://example.com/foobar
 
 All tags that don't have a URL payload will open with the UID embedded in a pre-defined URL instead, this case at `http://example.com/foobar?uid=<hex>`
 
 
 ## Meta-URL
 
-    java -jar nfc4pc-230307.jar -meta-url http://example.com/foobar
+    nfc --meta-url http://example.com/foobar
 
 All tags (with or without URL) open at a different URL. A tag with original URL of `http://example.org/sample` will open as `http://example.com/foobar?uid=<hex>&url=https://example.org/sample`. URL is optional, tags without URL will open with just the UID parameter (so similar to `--uid-url`)
 
-## Webhooks
+# Webhooks and headless operation
 
-    java -jar nfc4pc-230307.jar -webhook http://example.com/foobar
+    nfc --headless --webhook http://example.com/foobar
 
 All tags will generate a type `application/x-www-form-urlencoded` POST request to `http://example.com/foobar` with values `uid` and `url` (optional)
 
@@ -69,6 +69,8 @@ Use `--authorization <header>` to add Authorization header to the webhook POST. 
 # Desktop integration
 `nfc --desktop` will run nfc4pc as a system tray / system menu item. 
 
+# Experimental features
+### Tag emulation
+You can also turn a supported smart card reader into a tag. Tapping the reader with your phone will open the emulated website address. Right now only ACS ACR 1252U reader *with [ACS PC/SC driver installed](https://www.acs.com.hk/en/products/342/acr1252u-usb-nfc-reader-iii-nfc-forum-certified-reader/)* is supported. This will NOT work with Windows CCID driver or open source CCID driver present on Linux and macOS.
 
-### Tag emulation (experimental)
-You can also turn a supported smart card reader into a tag. Tapping the reader with your phone will open the emulated website address. Right now only ACS ACR 1252U reader *with ACS drivers* is supported.
+    nfc --emulate https://example.com -qr # print the QR code of the emulated URL and emulate a Mifare Ultralight tag with the URL
