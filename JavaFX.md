@@ -1,5 +1,5 @@
 # NFC4PC Desktop integration
-You need to have a JDK17+ with JavaFX for the desktop integration to work. If you tried to run `nfc --desktop` and it threw an exception and you were guided here, you were not using Java with JavaFX included.
+You need to have a JDK17+ with JavaFX for the desktop integration to work. If you tried to run `nfc --desktop` and it threw an exception (or opened this website), you were not using Java with JavaFX included.
 
 # Java 17+ with JavaFX support
 Recommended (read: the only one tested) Java for Desktop is Zulu JDK/JRE, FX variant. Please download it from [azul.com](https://www.azul.com/downloads/?version=java-17-lts&package=jdk-fx#zulu) (the link should lead you to a pre-filled download page, with the right version selected. Just select your platform and architecture).
