@@ -4,21 +4,13 @@ NFC tags are popular with mobile phones, because they require no additional soft
 NFC4PC is a small unix style utility for working with NFC tags. It reads URL-s from tags, transforms them if needed, and runs actions with those URL-s, by default opening a browser. Just like mobile phones do. 
 
 ## What you need:
-- Windows, macOS or Linux
-- a supported USB PC/SC contactless smart card reader (see below)
-- Java 17+ (Zulu JDK x86 recommended)
+- Windows, macOS or Linux (tested on Windows 10 (64 bit), macOS 13.4 (M1), Debian Bookworm (amd64))
+- [a supported USB PC/SC contactless smart card reader](https://github.com/martinpaljak/NFC4PC/wiki/Supported-readers)
+- [Java 17+ with JavaFX (Zulu JDK recommended)](https://github.com/martinpaljak/NFC4PC/wiki/JavaFX)
 - a NFC tag (Type 2 like NXP NTAG-s or Type 4 like [Fidesmo wearable with Fidesmo Links](https://www.linkedin.com/posts/fidesmo_fidesmo-links-activity-7053660571333763072-Zpia/))
 
-## Choose your reader
-Tested (Windows 10 x64, macOS 13.4 M1, Linux amd64 (Debian Bookworm)):
-- ACS ACR1252U [manufacturer](https://www.acs.com.hk/en/products/342/acr1252u-usb-nfc-reader-iii-nfc-forum-certified-reader/), [CCID](https://ccid.apdu.fr/ccid/shouldwork.html#0x072F0x223E)
-- ACS ACR1255U-J1 [manufacturer](https://www.acs.com.hk/en/products/403/acr1255u-j1-acs-secure-bluetooth®-nfc-reader/), [CCID](https://ccid.apdu.fr/ccid/shouldwork.html#0x072F0x223F)
-- Feitian R502-CL [manufacturer/shop](https://shop.ftsafe.us/products/r502), [CCID](https://ccid.apdu.fr/ccid/shouldwork.html#0x096E0x0608)
-- ~~ACS ACR122U [CCID](https://ccid.apdu.fr/ccid/shouldwork.html#0x072F0x90CC)~~ (not recommended, see also [this notice](https://www.acs.com.hk/en/press-release/2266/advanced-card-systems-ltd.-declaration-against-counterfeit-acr122u-nfc-readers/))
-- Probably other readers, from ACS and others. 
-
 ## Running nfc4pc
-Use Zulu JDK 17+ (for Intel, also on Apple silicon, due to JavaFX) OR use it headless
+Use [Zulu JDK 17+ with JavaFX](https://github.com/martinpaljak/NFC4PC/wiki/JavaFX) OR use it headless
 
     java -jar nfc4pc-230307.jar
 
