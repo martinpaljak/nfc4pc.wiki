@@ -3,16 +3,18 @@ A few contactless USB CCID smart card readers have been tested and different fea
 
 | Reader                            | USB ID      |Type 2 tags | Type 4 tags | Emulation | Comments |
 |:----------------------------------|:------------|:------------|:------------|:----------|:---------|
-| ACR 1252U-M1                      | 072f:223b   | YES         | YES         | YES       | Requires ACS driver |
-| ACR 1252U-M2                      | 072f:223e   | YES         | YES         | YES       | Requires ACS driver |
-| ACR 1255U-J1                      | 072f:223f   | no          | YES         | no        | |
-| Feitian R502-CL                   | 096e:0608   | YES         | YES         | no        | |
+| ACR 1252U-M1                      | 072f:223b   | YES         | YES         | YES       | Requires ACS driver; [manufacturer](https://www.acs.com.hk/en/products/342/acr1252u-usb-nfc-reader-iii-nfc-forum-certified-reader/) |
+| ACR 1252U-M2                      | 072f:223e   | YES         | YES         | YES       | Requires ACS driver; [shop](https://www.smartcardfocus.com/shop/ilp/id~841/acr1252u-dot-contactless-reader/p/index.shtml) |
+| ACR 1255U-J1                      | 072f:223f   | no          | YES         | no        | note #1; [manufacturer](https://www.acs.com.hk/en/products/403/acr1255u-j1-acs-secure-bluetooth®-nfc-reader/)|
+| Feitian R502-CL                   | 096e:0608   | YES         | YES         | no        | note #1; [manufacturer/shop](https://shop.ftsafe.us/products/r502)|
 | Identiv uTrust 3700 F             | 04e6:5790   | [planned (#2)](https://github.com/martinpaljak/NFC4PC/issues/2)     | YES         | planned   | |
-| HID OMNIKEY 5023                  | 076b:5023   | no          | YES         | no        | Works with operating system CCID driver |
-| Other PC/SC (CCID-USB) reader.    | N/A         | maybe/no    | YES         | no        | Works with operating system CCID driver |
+| HID OMNIKEY 5023                  | 076b:5023   | no          | YES         | no        | note #1 |
+| Other PC/SC (CCID-USB) reader.    | N/A         | maybe/no    | YES         | no        | note #1 |
 | ~ACR 122U~                        | 072f:2200   | sometimes   | sometimes   | no        | DO NOT USE! [ref#1](https://www.acs.com.hk/en/press-release/2266/advanced-card-systems-ltd.-declaration-against-counterfeit-acr122u-nfc-readers/), [ref#2](https://ccid.apdu.fr/ccid/unsupported.html#0x072F0x2200) |
 
+1. works with operating system CCID driver
 ----
+
 - Type 2 tags are the likes of NXP NTAG2XX
 - Type 4 tags are the likes of Fidesmo Links
 
