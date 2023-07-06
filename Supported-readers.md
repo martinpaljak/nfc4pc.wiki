@@ -4,7 +4,7 @@ A few contactless USB CCID smart card readers have been tested and different fea
 | Reader                            | USB ID      |Type 2 tags | Type 4 tags | Emulation | Comments |
 |:----------------------------------|:------------|:------------|:------------|:----------|:---------|
 | ACR 1252U-M1                      | 072f:223b   | YES         | YES         | YES       | Requires ACS driver; [manufacturer](https://www.acs.com.hk/en/products/342/acr1252u-usb-nfc-reader-iii-nfc-forum-certified-reader/) |
-| ACR 1252U-M2                      | 072f:223e   | YES         | YES         | YES       | Requires ACS driver; [shop](https://www.smartcardfocus.com/shop/ilp/id~841/acr1252u-dot-contactless-reader/p/index.shtml) |
+| ACR 1252U-DOT (1252U-M2)          | 072f:223e   | YES         | YES         | YES       | Requires ACS driver; [shop](https://www.smartcardfocus.com/shop/ilp/id~841/acr1252u-dot-contactless-reader/p/index.shtml) |
 | ACR 1255U-J1                      | 072f:223f   | no          | YES         | no        | note #1; [manufacturer](https://www.acs.com.hk/en/products/403/acr1255u-j1-acs-secure-bluetooth®-nfc-reader/)|
 | Feitian R502-CL                   | 096e:0608   | YES         | YES         | no        | note #1; [manufacturer/shop](https://shop.ftsafe.us/products/r502)|
 | Identiv uTrust 3700 F             | 04e6:5790   | [planned (#2)](https://github.com/martinpaljak/NFC4PC/issues/2)     | YES         | planned   | |
