@@ -6,4 +6,4 @@ Recommended (read: the only one tested) Java for Desktop is Zulu JDK/JRE, FX var
 
 Once installed, make sure you either set your `$JAVA_HOME` properly to that JDK or use the full path to `java` in your commands or aliases.
 
-Setting `$JAVA_LAUNCHER_VERBOSE` to `true` in your environment (`export JAVA_LAUNCHER_VERBOSE=true`) helps to debug java launcher and $JAVA_HOME usage.
+Setting `$JAVA_LAUNCHER_VERBOSE` to `true` in your environment (`export JAVA_LAUNCHER_VERBOSE=true`) helps to debug java launcher and `$JAVA_HOME` usage.
