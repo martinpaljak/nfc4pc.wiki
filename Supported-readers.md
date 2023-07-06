@@ -1,12 +1,18 @@
-# Useful Information
-| Reader                            | Type 2 tags | Type 4 tags | Emulation | Comments |
-|:----------------------------------|:------------|:------------|:----------|:---------|
-| ACR 1252U (M1, M2)                | YES         | YES         | YES       | Requires ACS driver |
-| ACR 122U                          | sometimes   | sometimes   | no        | NOT RECOMMENDED!    |
-| Feitian R502-CL                   | YES         | YES         | no        | |
-| Identiv uTrust 3700 F             | planned     | YES         | planned   | |
-| Any other PC/SC (CCID-USB) reader | no          | YES         | no        | Works with operating system CCID driver |
+# Smart card reader feature matrix
+A few contactless USB CCID smart card readers have been tested and different features are available:
 
+| Reader                            | USB ID      |Type 2 tags | Type 4 tags | Emulation | Comments |
+|:----------------------------------|:------------|:------------|:------------|:----------|:---------|
+| ACR 1252U-M1                      | 072f:223b   | YES         | YES         | YES       | Requires ACS driver |
+| ACR 1252U-M2                      | 072f:223e   | YES         | YES         | YES       | Requires ACS driver |
+| ACR 1255U-J1                      | 072f:223f   | no          | YES         | no        | |
+| Feitian R502-CL                   | 096e:0608   | YES         | YES         | no        | |
+| Identiv uTrust 3700 F             | 04e6:5790   | planned     | YES         | planned   | |
+| OMNIKEY 5023                      | 076b:5023   | no          | YES         | no        | Works with operating system CCID driver |
+| Other PC/SC (CCID-USB) reader.    | N/A         | maybe/no    | YES         | no        | Works with operating system CCID driver |
+| ~ACR 122U~                        |             | sometimes   | sometimes   | no        | NOT RECOMMENDED! |
 
 - Type 2 tags are the likes of NXP NTAG2XX
 - Type 4 tags are the likes of Fidesmo Links
+
+Please consult [@LudovicRousseau](https://github.com/LudovicRousseau)'s CCID driver documentation at https://ccid.apdu.fr, especially https://ccid.apdu.fr/select_readers/?features=contactless
