@@ -1,3 +1,5 @@
+> NB! If you got here "automagically" when trying to run `nfc4pc`, you definitely don't have the right Java runtime.
+
 # NFC4PC Desktop integration
 You need to have a JDK17+ with JavaFX for the desktop integration to work. If you tried to run `nfc --desktop` and it threw an exception (or opened this website), you were not using Java with JavaFX included.
 
