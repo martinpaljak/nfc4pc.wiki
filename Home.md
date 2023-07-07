@@ -33,8 +33,12 @@ During debugging and development it is sometimes needed not to just read a tag o
 
 When run interactively (versus daemon mode), `nfc` usually prints the read URL to the terminal as a string or QR code. If you just want to launch the URL in a browser, use `--browser/-b`. Your platforms default browser (URL handler) will be opened with the address from the scanned tag. On unix machines, if `$BROWSER` is set, it is executed instead of the platform default browser, or you can specify a path to a browser (or, in fact, any executable) as argument to `--browser`.
 
-## Developers and integrators: transforming URL-s
-Normally, the URL that is read from the tag is the URL that is used (opened in browser or printed as a QR code). Sometimes it is useful to construct a new URL from the tag data. nfc utility supports two type of automatic URL generation: 
+# Desktop integration
+`nfc --desktop` will run nfc4pc as a system tray / system menu item. **NB! [Java with JavaFX is required!](https://github.com/martinpaljak/NFC4PC/wiki/JavaFX)**
+
+
+# Developers and integrators: transforming URL-s
+Normally, the URL that is read from the tag is the URL that is used (opened in browser or printed as a QR code). Sometimes it is useful to construct a new URL from the tag data. `nfc` utility supports two type of automatic URL generation: 
 
 ## UID-s
 
@@ -49,7 +53,7 @@ All tags that don't have a URL payload will open with the UID embedded in a pre-
 
 All tags (with or without URL) open at a different URL. A tag with original URL of `http://example.org/sample` will open as `http://example.com/foobar?uid=<hex>&url=https://example.org/sample`. URL is optional, tags without URL will open with just the UID parameter (so similar to `--uid-url`)
 
-# Webhooks and headless operation
+## Webhooks and headless operation
 
     nfc --headless --webhook http://example.com/foobar
 
@@ -57,9 +61,6 @@ All tags will generate a type `application/x-www-form-urlencoded` POST request t
 
 Use `--authorization <header>` to add Authorization header to the webhook POST. Values like `Bearer XXXXXXXX` and `Basic ZGVtbzpwQDU1dzByZA==` work (full authorization header)
 
-
-# Desktop integration
-`nfc --desktop` will run nfc4pc as a system tray / system menu item. 
 
 # Experimental features
 ### Tag emulation
