@@ -10,7 +10,7 @@ PC-s don't have such software built in, but NFC4PC is a small unix style utility
 - a NFC tag (Type 2 like NXP NTAG-s or Type 4 like [Fidesmo wearable with Fidesmo Links](https://www.linkedin.com/posts/fidesmo_fidesmo-links-activity-7053660571333763072-Zpia/))
 
 ## Running nfc4pc
-Use [Zulu JDK 17+ with JavaFX](https://github.com/martinpaljak/NFC4PC/wiki/JavaFX) OR use it headless
+Using from command line or in headless mode should work with any Java (17+). For desktop integration [Java with JavaFX (like Zulu JDK)](https://github.com/martinpaljak/NFC4PC/wiki/JavaFX) is required.
 
     java -jar nfc4pc-230307.jar
 
@@ -33,7 +33,7 @@ During debugging and development it is sometimes needed not to just read a tag o
 
 When run interactively (versus daemon mode), `nfc` usually prints the read URL to the terminal as a string or QR code. If you just want to launch the URL in a browser, use `--browser/-b`. Your platforms default browser (URL handler) will be opened with the address from the scanned tag. On unix machines, if `$BROWSER` is set, it is executed instead of the platform default browser, or you can specify a path to a browser (or, in fact, any executable) as argument to `--browser`.
 
-## Transforming URL-s
+## Developers and integrators: transforming URL-s
 Normally, the URL that is read from the tag is the URL that is used (opened in browser or printed as a QR code). Sometimes it is useful to construct a new URL from the tag data. nfc utility supports two type of automatic URL generation: 
 
 ## UID-s
