@@ -73,3 +73,38 @@ Use `--authorization <header>` to add Authorization header to the webhook POST. 
 You can also turn a supported smart card reader into a tag. Tapping the reader with your phone will open the emulated website address. Right now only ACS ACR 1252U reader *with [ACS PC/SC driver installed](https://www.acs.com.hk/en/products/342/acr1252u-usb-nfc-reader-iii-nfc-forum-certified-reader/)* is supported. This will NOT work with Windows CCID driver or open source CCID driver present on Linux and macOS.
 
     nfc --emulate https://example.com -qr # print the QR code of the emulated URL and emulate a Mifare Ultralight tag with the URL
+
+
+# Usage examples
+- Read a tag and print the URL on the terminal
+
+      nfc
+
+- Read a tag and open the default browser
+
+      nfc -b
+
+- Read a tag and print the QR code of it
+
+      nfc -q
+
+- Read tags continuously, printing the QR code of the tag after clearing the screen
+
+      nfc -c -q -C
+
+- Read a tag and open it on a development meta-url
+
+      nfc -m https://example.com/test -b
+
+- Read a tag and if it does not contain a URL, open in default browser a webpage with the UID as parameter
+
+      nfc -u https://example.com/test -b
+
+# Similar software
+There are many different apps and tools for desktops for working with NFC tags. Many of them are for pay, only available for Windows or tie you to a subscription, or are meant for NFC tag management. NFC4PC does not intend to become an all-encompassing NFC toolkit. If operating systems implemented the functionality of opening websites from NFC tags in a similar way as mobile phones do, this software would probably not exist. The goal of `nfc` utility is to be as "invisible" as any other shell command - you would probably not pay for "ls" or "dir" commands, but the presence of them comes in handy. Likewise, the desktop integration has intentionally virtually no UI, as the goal of the tool is to be invisible, seamless, convenient and automagic.
+
+Nevertheless, here's a list of software from the same field (TBD):
+
+- aa
+- bb
+- cc
