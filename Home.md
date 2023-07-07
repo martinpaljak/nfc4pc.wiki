@@ -39,6 +39,8 @@ During debugging and development it is sometimes needed not to just read a tag o
 When run interactively (versus daemon mode), `nfc` usually prints the read URL to the terminal as a string or QR code. If you just want to launch the URL in a browser, use `--browser/-b`. Your platforms default browser (URL handler) will be opened with the address from the scanned tag. On unix machines, if `$BROWSER` is set, it is executed instead of the platform default browser, or you can specify a path to a browser (or, in fact, any executable) as argument to `--browser`.
 
 # Desktop integration
+<img width="191" alt="Screenshot 2023-07-07-nfc4pc" src="https://github.com/martinpaljak/NFC4PC/assets/46006/4b68e8d9-d638-47d4-8a2f-e0ebbfa82831">
+
 `nfc --desktop` will run nfc4pc as a system tray / system menu item. **NB! [Java with JavaFX is required!](https://github.com/martinpaljak/NFC4PC/wiki/JavaFX)**
 
 
