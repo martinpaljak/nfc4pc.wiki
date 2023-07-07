@@ -9,14 +9,16 @@ PC-s don't have such software built in, but NFC4PC is a small unix-style utility
 - [Java 17+ with JavaFX (Zulu JDK recommended)](https://github.com/martinpaljak/NFC4PC/wiki/JavaFX)
 - a NFC tag (Type 2 like NXP NTAG-s or Type 4 like [Fidesmo wearable with Fidesmo Links](https://www.linkedin.com/posts/fidesmo_fidesmo-links-activity-7053660571333763072-Zpia/))
 
-## Running nfc4pc
+## Installing and running nfc4pc
+Download the JAR file from [latest release](https://github.com/martinpaljak/NFC4PC/releases/latest).
+
 Using from command line or in headless mode should work with any Java (17+). For desktop integration [Java with JavaFX (like Zulu JDK)](https://github.com/martinpaljak/NFC4PC/wiki/JavaFX) is required.
 
-    java -jar nfc4pc-230307.jar
+    java -jar nfc4pc-230707.jar
 
 Recommended to add an alias into your `~/.profile`:
 
-    echo 'alias nfc="JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-17.jdk/Contents/Home java -jar ~/Downloads/nfc4pc-230321.jar"' >> ~/.profile
+    echo 'alias nfc="JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-17.jdk/Contents/Home java -jar ~/Downloads/nfc4pc-230707.jar"' >> ~/.profile
 
 Now the command to type on your terminal is simply "`nfc`".
 
