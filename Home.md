@@ -1,4 +1,4 @@
-# NFC tags with PC-s? Yes!
+# NFC tags with PC-s? Yes, please!
 NFC tags are popular with mobile phones, because they require no additional software to interact with. Just tap a tag with a phone (assuming you hit the right place on the phone, where the antenna is) and BOOM! A website opens! Convenient, seamless and ubiquitous.
 
 PC-s don't have such software built in, but NFC4PC is a small unix-style utility for working with NFC tags. It reads URL-s from tags, transforms them if needed, and runs actions with those URL-s, by default opening a browser. Just like mobile phones do. 
