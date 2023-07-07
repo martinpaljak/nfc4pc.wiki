@@ -10,6 +10,9 @@ PC-s don't have such software built in, but NFC4PC is a small unix-style utility
 - a NFC tag (Type 2 like NXP NTAG-s or Type 4 like [Fidesmo wearable with Fidesmo Links](https://www.linkedin.com/posts/fidesmo_fidesmo-links-activity-7053660571333763072-Zpia/))
 
 ## Installing and running nfc4pc
+
+[![Latest release](https://img.shields.io/github/release/martinpaljak/NFC4PC.svg)](https://github.com/martinpaljak/NFC4PC/releases/latest)
+
 Download the JAR file from [latest release](https://github.com/martinpaljak/NFC4PC/releases/latest).
 
 Using from command line or in headless mode should work with any Java (17+). For desktop integration [Java with JavaFX (like Zulu JDK)](https://github.com/martinpaljak/NFC4PC/wiki/JavaFX) is required.
