@@ -1,7 +1,7 @@
 # NFC tags with PC-s? Yes!
 NFC tags are popular with mobile phones, because they require no additional software to interact with. Just tap a tag with a phone (assuming you hit the right place on the phone, where the antenna is) and BOOM! A website opens! Convenient, seamless and ubiquitous.
 
-PC-s don't have such software built in, but NFC4PC is a small unix style utility for working with NFC tags. It reads URL-s from tags, transforms them if needed, and runs actions with those URL-s, by default opening a browser. Just like mobile phones do. 
+PC-s don't have such software built in, but NFC4PC is a small unix-style utility for working with NFC tags. It reads URL-s from tags, transforms them if needed, and runs actions with those URL-s, by default opening a browser. Just like mobile phones do. 
 
 ## What you need:
 - Windows, macOS or Linux (tested on Windows 10 (64 bit), macOS 13.4 (M1), Debian Bookworm (amd64))
@@ -40,18 +40,17 @@ When run interactively (versus daemon mode), `nfc` usually prints the read URL t
 # Developers and integrators: transforming URL-s
 Normally, the URL that is read from the tag is the URL that is used (opened in browser or printed as a QR code). Sometimes it is useful to construct a new URL from the tag data. `nfc` utility supports two type of automatic URL generation: 
 
-## UID-s
-
-    nfc -uid-url http://example.com/foobar
-
-All tags that don't have a URL payload will open with the UID embedded in a pre-defined URL instead, this case at `http://example.com/foobar?uid=<hex>`
-
-
 ## Meta-URL
 
     nfc --meta-url http://example.com/foobar
 
 All tags (with or without URL) open at a different URL. A tag with original URL of `http://example.org/sample` will open as `http://example.com/foobar?uid=<hex>&url=https://example.org/sample`. URL is optional, tags without URL will open with just the UID parameter (so similar to `--uid-url`)
+
+## UID URL triggers
+
+    nfc -uid-url http://example.com/foobar
+
+All tags that don't have a URL payload will open with the UID embedded in a pre-defined URL instead, this case at `http://example.com/foobar?uid=<hex>`. This is handy for making use of existing or locked NFC devices for automation purposes.
 
 ## Webhooks and headless operation
 
