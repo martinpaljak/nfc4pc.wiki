@@ -17,11 +17,11 @@ Download the JAR file from [latest release](https://github.com/martinpaljak/NFC4
 
 Using from command line or in headless mode should work with any Java (17+). For desktop integration [Java with JavaFX (like Zulu JDK)](https://github.com/martinpaljak/NFC4PC/wiki/JavaFX) is required.
 
-    java -jar nfc4pc-230707.jar
+    java -jar nfc4pc-230710.jar
 
 Recommended to add an alias into your `~/.profile`:
 
-    echo 'alias nfc="JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-17.jdk/Contents/Home java -jar ~/Downloads/nfc4pc-230707.jar"' >> ~/.profile
+    echo 'alias nfc="JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-17.jdk/Contents/Home java -jar ~/Downloads/nfc4pc-230710.jar"' >> ~/.profile
 
 Now the command to type on your terminal is simply "`nfc`".
 
@@ -99,6 +99,10 @@ You can also turn a supported smart card reader into a tag. Tapping the reader w
 - Read a tag and if it does not contain a URL, open in default browser a webpage with the UID as parameter
 
       nfc -u https://example.com/test -b
+
+# Support
+Open a discussion or issue. Please include your operating system, reader, and tag information, if available (`nfc --version --debug`)
+
 
 # Similar software
 There are many different apps and tools for desktops for working with NFC tags. Many of them are for pay, only available for Windows or tie you to a subscription, or are meant for NFC tag management. NFC4PC does not intend to become an all-encompassing NFC toolkit. If operating systems implemented the functionality of opening websites from NFC tags in a similar way as mobile phones do, this software would probably not exist. The goal of `nfc` utility is to be as "invisible" as any other shell command - you would probably not pay for "ls" or "dir" commands, but the presence of them comes in handy. Likewise, the desktop integration has intentionally virtually no UI, as the goal of the tool is to be invisible, seamless, convenient and automagic.
