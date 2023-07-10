@@ -7,12 +7,12 @@ A few contactless USB CCID smart card readers have been tested and different fea
 | ACR 1252U-DOT (1252U-M2)          | 072f:223e   | YES         | YES         | YES       | Requires ACS driver; [shop](https://www.smartcardfocus.com/shop/ilp/id~841/acr1252u-dot-contactless-reader/p/index.shtml) |
 | ACR 1255U-J1                      | 072f:223f   | YES          | YES         | no        | note #1; [manufacturer](https://www.acs.com.hk/en/products/403/acr1255u-j1-acs-secure-bluetooth®-nfc-reader/)|
 | Feitian R502-CL                   | 096e:0608   | YES         | YES         | no        | note #1; [manufacturer/shop](https://shop.ftsafe.us/products/r502)|
-| Identiv uTrust 3700 F             | 04e6:5790   | [planned (#2)](https://github.com/martinpaljak/NFC4PC/issues/2)     | YES         | evaluation   | |
-| HID OMNIKEY 5023                  | 076b:5023   | no          | YES         | no        | note #1 |
-| Other PC/SC (CCID-USB) reader.    | N/A         | maybe       | YES         | no        | note #1 |
+| Identiv uTrust 3700 F             | 04e6:5790   | YES         | YES         | evaluation   | |
+| HID OMNIKEY 5023                  | 076b:5023   | no?         | YES         | no        | note #1 |
+| Other PC/SC (CCID-USB) reader     | N/A         | maybe       | YES         | no        | note #1 |
 | ~ACR 122U~                        | ~072f:2200~   | ~sometimes~   | ~sometimes~   | ~no~        | DO NOT USE! [ref#1](https://www.acs.com.hk/en/press-release/2266/advanced-card-systems-ltd.-declaration-against-counterfeit-acr122u-nfc-readers/), [ref#2](https://ccid.apdu.fr/ccid/unsupported.html#0x072F0x2200) |
 
-PC/SC v2.01 readers with tag technology support should work
+PC/SC v2.01 readers with given tag technology support should work
 
 1. works with operating system CCID driver
 ----
