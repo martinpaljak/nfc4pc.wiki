@@ -7,7 +7,7 @@ PC-s don't have such software built in, but NFC4PC is a small unix-style utility
 - Windows, macOS or Linux (tested on Windows 10 (64 bit), macOS 13.4 (M1), Debian Bookworm (amd64))
 - [a supported USB PC/SC contactless smart card reader](https://github.com/martinpaljak/NFC4PC/wiki/Supported-readers)
 - [Java 17+ with JavaFX (Zulu JDK recommended)](https://github.com/martinpaljak/NFC4PC/wiki/JavaFX)
-- a NFC tag (Type 2 like NXP NTAG-s or Type 4 like [Fidesmo wearable with Fidesmo Links](https://www.linkedin.com/posts/fidesmo_fidesmo-links-activity-7053660571333763072-Zpia/))
+- Existing NFC tag with a URL (Type 2 like NXP NTAG-s or Type 4 like [Fidesmo wearable with Fidesmo Links](https://www.linkedin.com/posts/fidesmo_fidesmo-links-activity-7053660571333763072-Zpia/))
 
 ## Installing and running nfc4pc
 
