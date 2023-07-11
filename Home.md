@@ -53,11 +53,11 @@ Normally, the URL that is read from the tag is the URL that is used (opened in b
 
 All tags (with or without URL) open at a different URL. A tag with original URL of `http://example.org/sample` will open as `http://example.com/foobar?uid=<hex>&url=https://example.org/sample` (properly URL-encoded, of course). URL is optional, tags without URL will open with just the UID parameter (so similar to `--uid-url`)
 
-## UID URL triggers
+## UID URL
 
-    nfc -uid-url http://example.com/foobar
+    nfc --uid-url http://example.com/foobar
 
-All tags that don't have a URL payload will open with the UID embedded in a pre-defined URL instead, this case at `http://example.com/foobar?uid=<hex>`. This is handy for making use of existing or locked NFC devices for automation purposes.
+All tags that don't have a URL payload will open with the UID embedded in a pre-defined URL instead, this case at `http://example.com/foobar?uid=<hex>`. This is handy for making use of existing or locked NFC devices for automation purposes. Tags with a proper URL will still open with the original location (unlike with `--meta-url`)
 
 ## Webhooks and headless operation
 
