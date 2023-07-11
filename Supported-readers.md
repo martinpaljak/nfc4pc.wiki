@@ -19,7 +19,7 @@ PC/SC v2.01 readers with given tag technology support should work
 
 ----
 
-- Type 2 tags are the likes of NXP NTAG2XX
+- Type 2 tags are the likes of NXP NTAG
 - Type 4 tags are the likes of Fidesmo Links
 
 Please consult [@LudovicRousseau](https://github.com/LudovicRousseau)'s CCID driver documentation at https://ccid.apdu.fr, especially https://ccid.apdu.fr/select_readers/?features=contactless
