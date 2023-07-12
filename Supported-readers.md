@@ -3,8 +3,8 @@ A few contactless USB CCID smart card readers have been tested and different fea
 
 | Reader                            | USB ID      |Type 2 tags | Type 4 tags | Emulation | Comments |
 |:----------------------------------|:------------|:------------|:------------|:----------|:---------|
-| ACR 1252U-M1                      | 072f:223b   | YES         | YES         | YES       | Requires ACS driver; [manufacturer](https://www.acs.com.hk/en/products/342/acr1252u-usb-nfc-reader-iii-nfc-forum-certified-reader/) |
-| ACR 1252U-DOT (1252U-M2)          | 072f:223e   | YES         | YES         | YES       | Requires ACS driver; [shop](https://www.smartcardfocus.com/shop/ilp/id~841/acr1252u-dot-contactless-reader/p/index.shtml) |
+| ACR 1252U-M1                      | 072f:223b   | YES         | YES         | YES       | note #1; Emulation requires ACS driver; [manufacturer](https://www.acs.com.hk/en/products/342/acr1252u-usb-nfc-reader-iii-nfc-forum-certified-reader/) |
+| ACR 1252U-DOT (1252U-M2)          | 072f:223e   | YES         | YES         | YES       | note #1; Emulation requires ACS driver; [shop](https://www.smartcardfocus.com/shop/ilp/id~841/acr1252u-dot-contactless-reader/p/index.shtml) |
 | ACR 1255U-J1                      | 072f:223f   | YES          | YES         | no        | note #1; [manufacturer](https://www.acs.com.hk/en/products/403/acr1255u-j1-acs-secure-bluetooth®-nfc-reader/)|
 | Feitian R502-CL                   | 096e:0608   | YES         | YES         | no        | note #1; note #2; [manufacturer/shop](https://shop.ftsafe.us/products/r502)|
 | Identiv uTrust 3700 F             | 04e6:5790   | YES         | YES         | no   | note #1 |
@@ -15,7 +15,7 @@ A few contactless USB CCID smart card readers have been tested and different fea
 
 PC/SC v2.01 readers with given tag technology support should work
 
-1. Works with with operating system CCID driver
+1. Works with with operating system CCID driver (no driver installation needed)
 2. Feitian reader does not power down the chip after inactivity. Leaving a card on the reader for extended time can cause a heated up chip, which may result in unwanted consequences.
 
 ----
