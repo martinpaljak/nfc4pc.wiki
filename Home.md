@@ -12,6 +12,7 @@ PC-s don't have such software built in, but NFC4PC (aka `nfc`) is a small unix-s
 ## Installing and running nfc4pc
 
 [![Latest release](https://img.shields.io/github/release/martinpaljak/NFC4PC.svg)](https://github.com/martinpaljak/NFC4PC/releases/latest)
+[![Github all releases](https://img.shields.io/github/downloads/martinpaljak/NFC4PC/total.svg)](https://github.com/martinpaljak/NFC4PC/releases/latest)
 
 Download the JAR file from [latest release](https://github.com/martinpaljak/NFC4PC/releases/latest).
 
