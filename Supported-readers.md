@@ -1,10 +1,10 @@
 # Smart card reader feature matrix
 A few contactless USB CCID smart card readers have been tested and different features are available:
 
-| Reader                            | USB ID      |Type 2 tags | Type 4 tags | Emulation | Comments |
-|:----------------------------------|:------------|:------------|:------------|:----------|:---------|
+| Reader                              | USB ID      |Type 2 tags | Type 4 tags | Emulation | Comments |
+|:------------------------------------|:------------|:------------|:------------|:----------|:---------|
 | **`ACR 1252U-M1`**                  | `072f:223b`   | YES         | YES         | YES       | note #1; Emulation requires ACS driver; [manufacturer](https://www.acs.com.hk/en/products/342/acr1252u-usb-nfc-reader-iii-nfc-forum-certified-reader/) |
-| ACR 1252U-DOT (1252U-M2)          | `072f:223e`   | YES         | YES         | YES       | note #1; Emulation requires ACS driver; [shop](https://www.smartcardfocus.com/shop/ilp/id~841/acr1252u-dot-contactless-reader/p/index.shtml) |
+| ACR 1252U-DOT (1252U-M2)            | `072f:223e`   | YES         | YES         | YES       | note #1; Emulation requires ACS driver; [shop](https://www.smartcardfocus.com/shop/ilp/id~841/acr1252u-dot-contactless-reader/p/index.shtml) |
 | `ACR 1255U-J1`                      | `072f:223f`   | YES         | YES         | no        | note #1; [manufacturer](https://www.acs.com.hk/en/products/403/acr1255u-j1-acs-secure-bluetooth®-nfc-reader/)|
 | `Feitian R502-CL`                   | `096e:0608`   | YES         | YES         | no        | note #1; note #2; [manufacturer/shop](https://shop.ftsafe.us/products/r502)|
 | **`Identiv uTrust 3700 F`**         | `04e6:5790`   | YES         | YES         | no        | note #1; [manufacturer](https://www.identiv.com/products/logical-access-control/smart-card-readers-writers/contactless-smart-card-readers-writers/3700f)|
