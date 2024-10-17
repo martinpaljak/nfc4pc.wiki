@@ -7,6 +7,7 @@ A few contactless USB CCID smart card readers have been tested and different fea
 | `ACR 1252U-DOT` (`1252U-M2`)        | `072f:223e`   | YES         | YES         | YES       | note #1; Emulation requires ACS driver; [shop](https://www.smartcardfocus.com/shop/ilp/id~841/acr1252u-dot-contactless-reader/p/index.shtml) |
 | `ACR 1255U-J1`                      | `072f:223f`   | YES         | YES         | no        | note #1; [manufacturer](https://www.acs.com.hk/en/products/403/acr1255u-j1-acs-secure-bluetooth®-nfc-reader/)|
 | `ACR 1552U`                         | `0723:2303`   | YES         | YES         | tbd       | note #1; Emulation requires ACS driver; [manufacturer](https://www.acs.com.hk/en/products/575/acr1552u-usb-nfc-reader-iv/)|
+| `Circle CIR315`                     | `31aa:3001`   | YES (wip)   | YES (wip)   | tbd?      | note #1; [manufacturer](https://www.abcircle.com/en/product/4/CIR315A/contactless-smart-card-reader/) |
 | `Feitian R502-CL`                   | `096e:0608`   | YES         | YES         | no        | note #1; note #2; [manufacturer/shop](https://shop.ftsafe.us/products/r502)|
 | **`Identiv uTrust 3700 F`**         | `04e6:5790`   | YES         | YES         | no        | note #1; [manufacturer](https://www.identiv.com/products/logical-access-control/smart-card-readers-writers/contactless-smart-card-readers-writers/3700f)|
 | `HID OMNIKEY 5022 CL`               | `076b:5022`   | YES         | YES         | no        | note #1; [manufacturer](https://www.hidglobal.com/products/omnikey-5022-reader) |
