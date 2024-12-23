@@ -1,7 +1,7 @@
 > [!WARNING]
 > If you got here "automagically" when trying to run `nfc4pc`, you **DO NOT** have the right Java runtime.
 
-# NFC4PC Desktop integration
+# nfc4pc Desktop integration
 You need to have a JDK17+ with JavaFX for the desktop integration to work. If you tried to run `nfc --desktop` and it threw an exception (or opened this website), you were not using Java with JavaFX included.
 
 [FXTrayIcon](https://github.com/dustinkredmond/FXTrayIcon) by [@dustinkredmond](https://github.com/dustinkredmond) (MIT License) is used for showing the nice tray icon.
