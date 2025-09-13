@@ -21,7 +21,7 @@ A few contactless USB CCID smart card readers have been tested and different fea
 
 1. Works with operating system CCID driver (no driver installation needed)
 2. Feitian reader does not power down the chip after inactivity. Leaving a card on the reader for extended time can cause a heated up chip, which may result in unwanted consequences.
-3. ACR122U - just say no.
+3. **ACR122U - just say no**.
 
 
 > [!NOTE]
