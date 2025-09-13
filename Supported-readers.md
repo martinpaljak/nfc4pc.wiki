@@ -1,4 +1,8 @@
 # Smart card reader feature matrix
+
+> [!TIP]
+> Please consult [@LudovicRousseau](https://github.com/LudovicRousseau)'s CCID driver documentation at https://ccid.apdu.fr, especially https://ccid.apdu.fr/select_readers/?features=contactless
+
 A few contactless USB CCID smart card readers have been tested and different features are available:
 
 | Reader                              | USB ID      |Type 2 tags | Type 4 tags | Emulation | Comments |
@@ -13,17 +17,12 @@ A few contactless USB CCID smart card readers have been tested and different fea
 | `HID OMNIKEY 5022 CL`               | `076b:5022`   | YES         | YES         | no        | note #1; [manufacturer](https://www.hidglobal.com/products/omnikey-5022-reader) |
 | `HID OMNIKEY 5023 CL`               | `076b:5023`   | no?         | YES         | no        | note #1; [manufacturer](https://www.hidglobal.com/products/omnikey-5023-reader) |
 | `PC/SC (USB-CCID)` (others)         | `N/A`         | maybe       | YES         | no        | note #1 |
-| ~`ACR 122U`~                        | ~`072f:2200`~   | ~sometimes~   | ~sometimes~   | ~no~        | DO NOT USE! [ref#1](https://www.acs.com.hk/en/press-release/2266/advanced-card-systems-ltd.-declaration-against-counterfeit-acr122u-nfc-readers/), [ref#2](https://ccid.apdu.fr/ccid/unsupported.html#0x072F0x2200) |
-
-PC/SC v2.01 readers with given tag technology support should work
+| ~`ACR 122U`~                        | ~`072f:2200`~   | ~sometimes~   | ~sometimes~   | ~no~        | DO NOT USE! [ref#1](https://www.acs.com.hk/en/press-release/2266/advanced-card-systems-ltd.-declaration-against-counterfeit-acr122u-nfc-readers/), [ref#2](https://ccid.apdu.fr/ccid/unsupported.html#0x072F0x2200), note #3 |
 
 1. Works with operating system CCID driver (no driver installation needed)
 2. Feitian reader does not power down the chip after inactivity. Leaving a card on the reader for extended time can cause a heated up chip, which may result in unwanted consequences.
 3. ACR122U - just say no.
 
-----
 
-- Type 2 tags are the likes of NXP NTAG
-- Type 4 tags are the likes of Fidesmo Links
-
-Please consult [@LudovicRousseau](https://github.com/LudovicRousseau)'s CCID driver documentation at https://ccid.apdu.fr, especially https://ccid.apdu.fr/select_readers/?features=contactless
+> [!NOTE]
+> Any PC/SC v2.01 reader with given tag technology support _should_ work, assuming the presence of PC/SC driver.
